@@ -49,7 +49,6 @@ libraryDependencies ++= Seq(
   "software.amazon.awssdk" % "s3" % awsVersion,
   "software.amazon.awssdk" % "s3-transfer-manager" % awsVersion,
   "com.amazonaws" % "aws-lambda-java-events" % "3.13.0",
-  "io.kontainers" %% "purecsv" % "1.3.10",
   "com.gu" %% "content-api-client-default" % "30.0.0",
   "com.squareup.okhttp3" % "okhttp" % "4.10.0",
   "net.openhft" % "zero-allocation-hashing" % "0.6",
