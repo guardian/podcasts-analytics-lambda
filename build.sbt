@@ -35,9 +35,9 @@ dependencyOverrides ++= Seq(
 ).map("io.netty" % _ % "4.1.137.Final")
 
 dependencyOverrides ++= Seq(
-  "org.apache.httpcomponents.client5" % "httpclient5" % "5.6.3",
-  "org.apache.httpcomponents.core5" % "httpcore5" % "5.4.3",
-  "org.apache.httpcomponents.core5" % "httpcore5-h2" % "5.4.3"
+  "org.apache.httpcomponents.client5" % "httpclient5" % "5.7",
+  "org.apache.httpcomponents.core5" % "httpcore5" % "5.5.1",
+  "org.apache.httpcomponents.core5" % "httpcore5-h2" % "5.5.1"
 )
 
 libraryDependencies ++= Seq(
